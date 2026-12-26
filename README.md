@@ -1,5 +1,7 @@
 # ACE — IntuiTek¹ Agent Commerce Engine
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-thebrierfox-intuitek-ace-fbdd7010/badge.svg)](https://www.tensorblock.co/mcp/servers/github-thebrierfox-intuitek-ace-fbdd7010)
+
 > BYOK Python tools + AI-powered APIs + city market intelligence. One-time purchase or pay-per-report. No subscription required.
 
 ---
